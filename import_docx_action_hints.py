@@ -14,12 +14,14 @@ import re
 import zipfile
 import xml.etree.ElementTree as ET
 
-DOCX_FILE = "動作提示1012.docx" if os.path.exists("動作提示1012.docx") else (
-    "動作提示1007.docx" if os.path.exists("動作提示1007.docx") else (
-        "動作提示0923.docx" if os.path.exists("動作提示0923.docx") else (
-            "動作提示0916.docx" if os.path.exists("動作提示0916.docx") else (
-                "動作提示0909.docx" if os.path.exists("動作提示0909.docx") else (
-                    "動作提示0905.docx" if os.path.exists("動作提示0905.docx") else "動作提示.docx"
+DOCX_FILE = "動作提示1101.docx" if os.path.exists("動作提示1101.docx") else (
+    "動作提示1012.docx" if os.path.exists("動作提示1012.docx") else (
+        "動作提示1007.docx" if os.path.exists("動作提示1007.docx") else (
+            "動作提示0923.docx" if os.path.exists("動作提示0923.docx") else (
+                "動作提示0916.docx" if os.path.exists("動作提示0916.docx") else (
+                    "動作提示0909.docx" if os.path.exists("動作提示0909.docx") else (
+                        "動作提示0905.docx" if os.path.exists("動作提示0905.docx") else "動作提示.docx"
+                    )
                 )
             )
         )
@@ -212,8 +214,8 @@ def is_item_start(text):
         return False
     first_line = lines[0]
     
-    # Matches item start with number, e.g. "1. ", "13. ", "11/12：34.約旦", "11/13、11/15：13.是諸眾生", "11/15：40.【曲目2：第十功德】"
-    if re.match(r'^(?:(?:\d{2}/\d{2}|\d{2})(?:[、,，](?:\d{2}/\d{2}|\d{2}))*[:：])?\s*(?:\d+[\.、\s]|【)', first_line):
+    # Matches item start with number, e.g. "1. ", "13. ", "11/12：34.約旦", "11/13、11/15：13.是諸眾生", "11/15：40.【曲目2：第十功德】", "11/14： -生生世世都在菩提中"
+    if re.match(r'^(?:(?:\d{2}/\d{2}|\d{2})(?:[、,，](?:\d{2}/\d{2}|\d{2}))*[:：])?\s*(?:\d+[\.、\s]|【|[-－—])', first_line):
         return True
     
     # Matches key action segments without leading numbers
@@ -337,6 +339,8 @@ def main():
             if is_item_start(cell_text):
                 lines = [l.strip() for l in cell_text.split('\n') if l.strip()]
                 title = lines[0] if lines else "動作提示"
+                if re.match(r'^11/14[：:]\s*[-－—]\s*生生世世都在菩提中', title):
+                    title = "11/14：36.辛巴威-生生世世都在菩提中"
                 
                 # Remove title line from details if it was the first line
                 details_text = split_east_west_lines(lines[1:]) if len(lines) > 1 else []

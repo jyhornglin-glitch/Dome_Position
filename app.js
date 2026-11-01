@@ -4760,11 +4760,11 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // 左直排表頭
     ctx.fillText(`步驟 1 - ${col1EndIdx + 1} 定位座標`, startX + coordColW / 2, startY + headerH / 2);
-    ctx.fillText(`曲目及燈號`, startX + coordColW + coordColW / 2, startY + headerH / 2);
+    ctx.fillText(`曲目名稱`, startX + coordColW + coordColW / 2, startY + headerH / 2);
     
     // 右直排表頭
     ctx.fillText(`步驟 ${col2StartIdx + 1} - ${formations.length} 定位座標`, col2StartX + coordColW / 2, startY + headerH / 2);
-    ctx.fillText(`曲目及燈號`, col2StartX + coordColW + coordColW / 2, startY + headerH / 2);
+    ctx.fillText(`曲目名稱`, col2StartX + coordColW + coordColW / 2, startY + headerH / 2);
 
     // 5.3 輔助函式：取得某群組展開後的子項目清單
     function getGroupExpandedItems(group) {
@@ -5098,31 +5098,17 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       // ===================================================================
-      // 第二欄：表演曲目名稱及燈號 (寬度 coordColW = 173px 等寬，智慧極大化)
+      // 第二欄：表演曲目名稱 (寬度 coordColW = 173px 等寬，取消貼圖與燈號，文字滿版極大化)
       // ===================================================================
       const expandedItems = group.expandedItems || [];
       const numItems = expandedItems.length;
-      const labelColStartX = colStartX + coordColW + 6;
+      const labelColStartX = colStartX + coordColW + 8;
       const subRowH = rowH_local / numItems;
-
-      const englishCategory = getEnglishCategory(performer.category || 'A白');
-
-      // 固定右側雙槽位座標：燈號槽位在最右，貼圖槽位固定在燈號左側 (無燈號時貼圖絕不右靠)
-      const badgeW_small = 22; // 蓮花燈標籤固定寬度
-      const badgeH_small = Math.min(34, Math.max(20, Math.round(subRowH * 0.72))); // 高度顯著增加至最高 34px (長方形柱狀色塊)
-      const stickerSize = Math.min(31, Math.max(20, Math.round(subRowH * 0.65)));
-
-      const lampStartX = colStartX + colW - badgeW_small - 4; // 最右側固定蓮花燈槽位
-      const stickerDrawX = lampStartX - stickerSize - 4;     // 固定貼圖槽位 (永遠在燈號左側)
-      const maxTextW = stickerDrawX - labelColStartX - 3;    // 文字最大可用寬度 (與貼圖保持安全距離)
+      const maxTextW = colStartX + colW - labelColStartX - 6; // 完整享受第二欄全部寬度 (約 159px)
 
       for (let k = 0; k < numItems; k++) {
         const item = expandedItems[k];
         const cardStepName = item.name;
-        const lampColor = item.lamp;
-        const hasLamp = (lampColor === '黃' || lampColor === '綠');
-        const stepDisplayType = item.displayType;
-
         const subCenterY = rY + (k + 0.5) * subRowH;
 
         // 如果有多個串接項目，項目之間繪製細虛線分割
@@ -5144,9 +5130,7 @@ document.addEventListener('DOMContentLoaded', () => {
           const mainTitle = parenMatch[1].trim();
           const insideParen = parenMatch[2].replace(/^\(|\)$/g, '').trim();
           const slashParts = insideParen.split('/').map(s => s.trim()).filter(s => s.length > 0);
-
           const isSingleItem = (numItems === 1);
-          const maxTextW_sub = isSingleItem ? (colStartX + colW - labelColStartX - 4) : maxTextW;
 
           // 判斷是否為 3 列項目 (包含 3 個以上段落，如 圓、主機板)
           if (slashParts.length >= 3 && isSingleItem) {
@@ -5155,70 +5139,43 @@ document.addEventListener('DOMContentLoaded', () => {
             let line2 = '';
 
             if (slashParts.length >= 4) {
-              // 例如 主機板: line1 = '天空破了洞 / 做環保', line2 = '代謝不住 / 大愛亮起來'
               line1 = slashParts.slice(0, 2).join(' / ');
               line2 = slashParts.slice(2).join(' / ');
             } else if (slashParts[0].length >= 5) {
               line1 = slashParts[0];
               line2 = slashParts.slice(1).join(' / ');
             } else {
-              // 例如 圓: line1 = '序 / 生老病死', line2 = '六度'
               line1 = slashParts.slice(0, 2).join(' / ');
               line2 = slashParts.slice(2).join(' / ');
             }
 
-            let fontSize0 = 34;
+            let fontSize0 = 38;
             ctx.font = `bold ${fontSize0}px 'Noto Sans TC', sans-serif`;
-            while (ctx.measureText(line0).width > maxTextW && fontSize0 > 13) {
+            while (ctx.measureText(line0).width > maxTextW && fontSize0 > 14) {
               fontSize0 -= 0.5;
               ctx.font = `bold ${fontSize0}px 'Noto Sans TC', sans-serif`;
             }
 
-            let fontSize1 = 23;
+            let fontSize1 = 26;
             ctx.font = `bold ${fontSize1}px 'Noto Sans TC', sans-serif`;
-            while (ctx.measureText(line1).width > maxTextW_sub && fontSize1 > 10.5) {
+            while (ctx.measureText(line1).width > maxTextW && fontSize1 > 11) {
               fontSize1 -= 0.5;
               ctx.font = `bold ${fontSize1}px 'Noto Sans TC', sans-serif`;
             }
 
-            let fontSize2 = 23;
+            let fontSize2 = 26;
             ctx.font = `bold ${fontSize2}px 'Noto Sans TC', sans-serif`;
-            while (ctx.measureText(line2).width > maxTextW_sub && fontSize2 > 10.5) {
+            while (ctx.measureText(line2).width > maxTextW && fontSize2 > 11) {
               fontSize2 -= 0.5;
               ctx.font = `bold ${fontSize2}px 'Noto Sans TC', sans-serif`;
             }
 
             // 3 列垂直分佈計算
-            const lineGap = (subRowH >= 58) ? 3.0 : 2.0;
+            const lineGap = (subRowH >= 58) ? 3.5 : 2.5;
             const totalTextH = (fontSize0 * 0.85) + (fontSize1 * 0.85) + (fontSize2 * 0.85) + (lineGap * 2);
             const y0 = subCenterY - totalTextH / 2 + (fontSize0 * 0.42);
             const y1 = y0 + (fontSize0 * 0.45) + lineGap + (fontSize1 * 0.45);
             const y2 = y1 + (fontSize1 * 0.45) + lineGap + (fontSize2 * 0.45);
-
-            // 地標貼圖與燈號靠上對齊至第 1 列 (y0 水平線)
-            const targetY_decor = y0;
-
-            const stickerUrl = `images/stickers/${stepDisplayType}_${englishCategory}.png`;
-            const cachedImg = loadedStickers[stickerUrl];
-            if (cachedImg) {
-              const stickerDrawY = targetY_decor - stickerSize / 2;
-              ctx.drawImage(cachedImg, stickerDrawX, stickerDrawY, stickerSize, stickerSize);
-            }
-
-            if (hasLamp) {
-              const lampDrawY = targetY_decor - badgeH_small / 2;
-              const lampHex = lampColor === '黃' ? '#eab308' : '#0B954B';
-
-              ctx.fillStyle = lampHex;
-              drawCanvasRoundRect(ctx, lampStartX, lampDrawY, badgeW_small, badgeH_small, 4, true, false);
-
-              ctx.fillStyle = lampColor === '黃' ? '#0f172a' : '#ffffff';
-              const lampFontSize = Math.min(17, Math.max(12, Math.round(badgeH_small * 0.52)));
-              ctx.font = `bold ${lampFontSize}px 'Noto Sans TC', sans-serif`;
-              ctx.textAlign = 'center';
-              ctx.textBaseline = 'middle';
-              ctx.fillText(lampColor, lampStartX + badgeW_small / 2, lampDrawY + badgeH_small / 2 + 0.5);
-            }
 
             ctx.fillStyle = '#0f172a';
             ctx.font = `bold ${fontSize0}px 'Noto Sans TC', sans-serif`;
@@ -5236,50 +5193,25 @@ document.addEventListener('DOMContentLoaded', () => {
             // 標準 2 列排版 (如 教育、人文、無船3、有船 等)
             const subTitle = parenMatch[2].trim();
 
-            let mainFontSize = isSingleItem ? 36 : 26;
+            let mainFontSize = isSingleItem ? 42 : 30;
             ctx.font = `bold ${mainFontSize}px 'Noto Sans TC', sans-serif`;
-            while (ctx.measureText(mainTitle).width > maxTextW && mainFontSize > 13) {
+            while (ctx.measureText(mainTitle).width > maxTextW && mainFontSize > 14) {
               mainFontSize -= 0.5;
               ctx.font = `bold ${mainFontSize}px 'Noto Sans TC', sans-serif`;
             }
 
-            let subFontSize = isSingleItem ? 25 : 16;
+            let subFontSize = isSingleItem ? 28 : 19;
             ctx.font = `bold ${subFontSize}px 'Noto Sans TC', sans-serif`;
-            while (ctx.measureText(subTitle).width > maxTextW_sub && subFontSize > 10) {
+            while (ctx.measureText(subTitle).width > maxTextW && subFontSize > 11) {
               subFontSize -= 0.5;
               ctx.font = `bold ${subFontSize}px 'Noto Sans TC', sans-serif`;
             }
 
             // 兩列垂直佈局計算
-            const lineGap = isSingleItem ? 3.5 : 2;
+            const lineGap = isSingleItem ? 4.0 : 2.5;
             const totalTextH = (mainFontSize * 0.85) + (subFontSize * 0.85) + lineGap;
             const mainY = subCenterY - totalTextH / 2 + (mainFontSize * 0.42);
             const subY = mainY + (mainFontSize * 0.45) + lineGap + (subFontSize * 0.45);
-
-            // 單一子項時，地標貼圖與燈號靠上對齊至第 1 列 (mainY 水平線)
-            const targetY_decor = isSingleItem ? mainY : subCenterY;
-
-            const stickerUrl = `images/stickers/${stepDisplayType}_${englishCategory}.png`;
-            const cachedImg = loadedStickers[stickerUrl];
-            if (cachedImg) {
-              const stickerDrawY = targetY_decor - stickerSize / 2;
-              ctx.drawImage(cachedImg, stickerDrawX, stickerDrawY, stickerSize, stickerSize);
-            }
-
-            if (hasLamp) {
-              const lampDrawY = targetY_decor - badgeH_small / 2;
-              const lampHex = lampColor === '黃' ? '#eab308' : '#0B954B';
-
-              ctx.fillStyle = lampHex;
-              drawCanvasRoundRect(ctx, lampStartX, lampDrawY, badgeW_small, badgeH_small, 4, true, false);
-
-              ctx.fillStyle = lampColor === '黃' ? '#0f172a' : '#ffffff';
-              const lampFontSize = Math.min(17, Math.max(12, Math.round(badgeH_small * 0.52)));
-              ctx.font = `bold ${lampFontSize}px 'Noto Sans TC', sans-serif`;
-              ctx.textAlign = 'center';
-              ctx.textBaseline = 'middle';
-              ctx.fillText(lampColor, lampStartX + badgeW_small / 2, lampDrawY + badgeH_small / 2 + 0.5);
-            }
 
             ctx.fillStyle = '#0f172a';
             ctx.font = `bold ${mainFontSize}px 'Noto Sans TC', sans-serif`;
@@ -5292,50 +5224,28 @@ document.addEventListener('DOMContentLoaded', () => {
             ctx.fillText(subTitle, labelColStartX, subY);
           }
         } else {
-          // 無括號項目（五大洲各子項目等）：貼圖與燈號維持在 subCenterY
-          const stickerUrl = `images/stickers/${stepDisplayType}_${englishCategory}.png`;
-          const cachedImg = loadedStickers[stickerUrl];
-          if (cachedImg) {
-            const stickerDrawY = subCenterY - stickerSize / 2;
-            ctx.drawImage(cachedImg, stickerDrawX, stickerDrawY, stickerSize, stickerSize);
-          }
-
-          if (hasLamp) {
-            const lampDrawY = subCenterY - badgeH_small / 2;
-            const lampHex = lampColor === '黃' ? '#eab308' : '#0B954B';
-
-            ctx.fillStyle = lampHex;
-            drawCanvasRoundRect(ctx, lampStartX, lampDrawY, badgeW_small, badgeH_small, 4, true, false);
-
-            ctx.fillStyle = lampColor === '黃' ? '#0f172a' : '#ffffff';
-            const lampFontSize = Math.min(17, Math.max(12, Math.round(badgeH_small * 0.52)));
-            ctx.font = `bold ${lampFontSize}px 'Noto Sans TC', sans-serif`;
-            ctx.textAlign = 'center';
-            ctx.textBaseline = 'middle';
-            ctx.fillText(lampColor, lampStartX + badgeW_small / 2, lampDrawY + badgeH_small / 2 + 0.5);
-          }
-
+          // 無括號項目（五大洲各子項目等）
           if (cardStepName.includes('/')) {
             const slashParts = cardStepName.split('/').map(s => s.trim()).filter(Boolean);
             if (slashParts.length >= 2) {
               const line1 = slashParts[0];
               const line2 = slashParts.slice(1).join(' / ');
 
-              let fontSize1 = 23;
+              let fontSize1 = 26;
               ctx.font = `bold ${fontSize1}px 'Noto Sans TC', sans-serif`;
-              while (ctx.measureText(line1).width > maxTextW && fontSize1 > 10.5) {
+              while (ctx.measureText(line1).width > maxTextW && fontSize1 > 11) {
                 fontSize1 -= 0.5;
                 ctx.font = `bold ${fontSize1}px 'Noto Sans TC', sans-serif`;
               }
 
-              let fontSize2 = 21;
+              let fontSize2 = 24;
               ctx.font = `bold ${fontSize2}px 'Noto Sans TC', sans-serif`;
-              while (ctx.measureText(line2).width > maxTextW && fontSize2 > 10) {
+              while (ctx.measureText(line2).width > maxTextW && fontSize2 > 10.5) {
                 fontSize2 -= 0.5;
                 ctx.font = `bold ${fontSize2}px 'Noto Sans TC', sans-serif`;
               }
 
-              const lineGap = 1.5;
+              const lineGap = 2.0;
               const totalTextH = (fontSize1 * 0.85) + (fontSize2 * 0.85) + lineGap;
               const y1 = subCenterY - totalTextH / 2 + (fontSize1 * 0.42);
               const y2 = y1 + (fontSize1 * 0.45) + lineGap + (fontSize2 * 0.45);
@@ -5351,11 +5261,11 @@ document.addEventListener('DOMContentLoaded', () => {
               ctx.fillText(line2, labelColStartX, y2);
             } else {
               let fontSize = (numItems === 1) 
-                ? (cardStepName.length <= 4 ? 32 : (cardStepName.length <= 8 ? 29 : 25))
-                : (numItems <= 4 ? 28 : 28);
+                ? (cardStepName.length <= 4 ? 36 : (cardStepName.length <= 8 ? 32 : 28))
+                : (numItems <= 4 ? 30 : 28);
 
               ctx.font = `bold ${fontSize}px 'Noto Sans TC', sans-serif`;
-              while (ctx.measureText(cardStepName).width > maxTextW && fontSize > 11) {
+              while (ctx.measureText(cardStepName).width > maxTextW && fontSize > 12) {
                 fontSize -= 0.5;
                 ctx.font = `bold ${fontSize}px 'Noto Sans TC', sans-serif`;
               }
@@ -5367,11 +5277,11 @@ document.addEventListener('DOMContentLoaded', () => {
             }
           } else {
             let fontSize = (numItems === 1) 
-              ? (cardStepName.length <= 4 ? 32 : (cardStepName.length <= 8 ? 29 : 25))
-              : (numItems <= 4 ? 28 : 28);
+              ? (cardStepName.length <= 4 ? 36 : (cardStepName.length <= 8 ? 32 : 28))
+              : (numItems <= 4 ? 30 : 28);
 
             ctx.font = `bold ${fontSize}px 'Noto Sans TC', sans-serif`;
-            while (ctx.measureText(cardStepName).width > maxTextW && fontSize > 11) {
+            while (ctx.measureText(cardStepName).width > maxTextW && fontSize > 12) {
               fontSize -= 0.5;
               ctx.font = `bold ${fontSize}px 'Noto Sans TC', sans-serif`;
             }
@@ -5557,12 +5467,11 @@ document.addEventListener('DOMContentLoaded', () => {
       const displayType = getDisplayType(f.key);
       const lineColorInfo = FORMATION_COLORS[displayType] || FORMATION_COLORS[f.key] || { hex: '#d97706', name: '黃線' };
 
-      // --- 第 1 列：步驟名稱（不換行，橫向完整展開，文字極大化） ---
+      // --- 第 1 列：步驟名稱（不換行，橫向完整展開，文字置中極大化） ---
       const cardStepName = getCardStepName(f.key, selectedSessionKey);
-      const labelStartX = colStartX + 6;
       const maxLabelWidth = colW - 12; // 可用寬度 118px
 
-      let fontSize = (cardStepName.length <= 3) ? 23 : (cardStepName.length <= 5 ? 20.5 : (cardStepName.length <= 7 ? 18.5 : 16));
+      let fontSize = (cardStepName.length <= 3) ? 24 : (cardStepName.length <= 5 ? 21.5 : (cardStepName.length <= 7 ? 19 : 16.5));
       ctx.font = `bold ${fontSize}px 'Noto Sans TC', sans-serif`;
       while (ctx.measureText(cardStepName).width > maxLabelWidth && fontSize > 8) {
         fontSize -= 0.5;
@@ -5570,66 +5479,17 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       ctx.font = `bold ${fontSize}px 'Noto Sans TC', sans-serif`;
       ctx.fillStyle = '#0f172a';
-      ctx.textAlign = 'left';
+      ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
 
       const nameY = rY + ((colIdx === 2) ? 22 : 18);
-      ctx.fillText(cardStepName, labelStartX, nameY);
+      ctx.fillText(cardStepName, colStartX + colW / 2, nameY);
 
-      // --- 第 2 列左側與右側：專屬地標貼圖、燈號色塊與座標色塊 ---
-      const rawLampVal = STEP_LAMP_COLORS[f.key];
-      let lampColor = '';
-      if (typeof rawLampVal === 'string') {
-        lampColor = rawLampVal;
-      } else if (rawLampVal && typeof rawLampVal === 'object') {
-        lampColor = rawLampVal[selectedSessionKey] || '';
-      }
-      const hasLamp = (lampColor === '黃' || lampColor === '綠');
-
-      // 三欄中個別單元格的寬度與高度配置 (自適應行高)
-      const badgeW = hasLamp ? 68 : 72; // 有燈號時色塊 68px，無燈號時 72px
-      const badgeH = (colIdx === 2) ? 54 : 48; // 欄 1、2 為 48px，欄 3 為 54px 大色塊
-      const badgeX = colStartX + colW - badgeW - 4;
-      const badgeY = rY + ((colIdx === 2) ? 46 : 36); // 下移至單元格下半部
-      const visualY = badgeY + badgeH / 2; // 與右側色塊垂直居中
-
-      const englishCategory = getEnglishCategory(performer.category || 'A白');
-      const stickerUrl = `images/stickers/${displayType}_${englishCategory}.png`;
-      const cachedImg = loadedStickers[stickerUrl];
-
-      if (hasLamp) {
-        // 有燈號時：貼圖 22px，燈號色塊 18x26px
-        const stickerSize = (colIdx === 2) ? 24 : 22;
-        const stickerDrawX = colStartX + 4;
-        const stickerDrawY = visualY - stickerSize / 2;
-        if (cachedImg) {
-          ctx.drawImage(cachedImg, stickerDrawX, stickerDrawY, stickerSize, stickerSize);
-        }
-
-        const badgeW_small = 18;
-        const badgeH_small = (colIdx === 2) ? 28 : 24;
-        const lampStartX = stickerDrawX + stickerSize + 3; 
-        const lampDrawY = visualY - badgeH_small / 2;
-        const lampHex = lampColor === '黃' ? '#eab308' : '#0B954B';
-
-        ctx.fillStyle = lampHex;
-        drawCanvasRoundRect(ctx, lampStartX, lampDrawY, badgeW_small, badgeH_small, 4, true, false);
-
-        ctx.fillStyle = lampColor === '黃' ? '#0f172a' : '#ffffff';
-        ctx.font = "bold 12.5px 'Noto Sans TC', sans-serif";
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.fillText(lampColor, lampStartX + badgeW_small / 2, lampDrawY + badgeH_small / 2 + 0.5);
-      } else {
-        // 無燈號時：地標貼圖極大化為 36~40px，於左側區域完全置中
-        const stickerSize = (colIdx === 2) ? 40 : 36;
-        const leftAreaW = badgeX - (colStartX + 4);
-        const stickerDrawX = colStartX + 4 + (leftAreaW - stickerSize) / 2;
-        const stickerDrawY = visualY - stickerSize / 2;
-        if (cachedImg) {
-          ctx.drawImage(cachedImg, stickerDrawX, stickerDrawY, stickerSize, stickerSize);
-        }
-      }
+      // --- 第 2 列：取消貼圖與燈號，座標色塊滿版極大化橫向展開 ---
+      const badgeW = colW - 12; // 滿版寬度 118px
+      const badgeH = (colIdx === 2) ? 56 : 50; // 欄 1、2 為 50px，欄 3 為 56px 大色塊
+      const badgeX = colStartX + 6; // 水平置中
+      const badgeY = rY + ((colIdx === 2) ? 44 : 36); // 單元格下半部
 
       if (rawCoord !== '無' && rawCoord !== '-') {
         // 繪製指引線圓角長方形色塊
@@ -5661,9 +5521,9 @@ document.addEventListener('DOMContentLoaded', () => {
             rightSub = rightMatch[2];
           }
 
-          // 自適應計算字型大小 (起步 42px)
-          let mainFontSize = Math.min(46, Math.round(badgeH * 0.82));
-          const subFontSize = 9.5; 
+          // 自適應計算字型大小 (滿版寬度下起步 52px)
+          let mainFontSize = Math.min(52, Math.round(badgeH * 0.85));
+          const subFontSize = 11.5; 
 
           ctx.font = `bold ${mainFontSize}px 'Outfit', sans-serif`;
           let wLeftMain = ctx.measureText(leftMain).width;
@@ -5715,8 +5575,8 @@ document.addEventListener('DOMContentLoaded', () => {
             subText = match[2];
           }
 
-          let mainFontSize = Math.min(46, Math.round(badgeH * 0.82));
-          const subFontSize = 9.5;
+          let mainFontSize = Math.min(52, Math.round(badgeH * 0.85));
+          const subFontSize = 11.5;
 
           ctx.font = `bold ${mainFontSize}px 'Outfit', sans-serif`;
           let wMain = ctx.measureText(mainText).width;
@@ -6681,13 +6541,15 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // =========================================================================
-    // Batch Position Card Print (A4 12-Card Grid) Implementation
+    // Batch Position Card Print (A4 16-Card Grid: 4 Columns x 4 Rows) Implementation
     // =========================================================================
     const openBatchPrintModalBtn = document.getElementById('openBatchPrintModalBtn');
     const openBatchPrintFromModalBtn = document.getElementById('openBatchPrintFromModalBtn');
     const closeBatchPrintModalBtn = document.getElementById('closeBatchPrintModalBtn');
     const batchPrintModal = document.getElementById('batchPrintModal');
     const batchPrintInput = document.getElementById('batchPrintInput');
+    const batchCategorySelect = document.getElementById('batchCategorySelect');
+    const batchLoadCategoryBtn = document.getElementById('batchLoadCategoryBtn');
     const parseBatchPrintBtn = document.getElementById('parseBatchPrintBtn');
     const downloadBatchPdfBtn = document.getElementById('downloadBatchPdfBtn');
     const startBatchPrintBtn = document.getElementById('startBatchPrintBtn');
@@ -6697,12 +6559,94 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let batchParsedPerformers = [];
 
+    // 動態填入「快速帶入名單」之組別選項 (全區與各組別)
+    function populateBatchCategorySelect() {
+      if (!batchCategorySelect) return;
+      const currentVal = batchCategorySelect.value;
+      batchCategorySelect.innerHTML = '';
+
+      const sourceData = (typeof performersData !== 'undefined' && performersData) ? performersData : [];
+      const totalCount = sourceData.length;
+
+      // 1. 全區選項
+      const allOpt = document.createElement('option');
+      allOpt.value = 'all';
+      allOpt.textContent = `全區所有演繹人員 (全部組別 · 共 ${totalCount} 人)`;
+      batchCategorySelect.appendChild(allOpt);
+
+      // 2. 統計各組別名單人數
+      const catCountMap = {};
+      sourceData.forEach(p => {
+        const cat = p.category || '未分組';
+        catCountMap[cat] = (catCountMap[cat] || 0) + 1;
+      });
+
+      // 依組別名稱字母與筆畫自然排序 (A白, A藍, B白, B藍...)
+      const sortedCats = Object.keys(catCountMap).sort((a, b) => a.localeCompare(b, 'zh-Hant'));
+      sortedCats.forEach(cat => {
+        const opt = document.createElement('option');
+        opt.value = cat;
+        opt.textContent = `組別：${cat} (${catCountMap[cat]} 人)`;
+        batchCategorySelect.appendChild(opt);
+      });
+
+      // 預設選中當前演繹者的組別 (若有)
+      if (currentPerformer && currentPerformer.category && catCountMap[currentPerformer.category]) {
+        batchCategorySelect.value = currentPerformer.category;
+      } else if (currentVal && (currentVal === 'all' || catCountMap[currentVal])) {
+        batchCategorySelect.value = currentVal;
+      } else {
+        batchCategorySelect.value = 'all';
+      }
+    }
+
+    // 點擊「帶入名單並解析」快速整批匯入
+    if (batchLoadCategoryBtn) {
+      batchLoadCategoryBtn.addEventListener('click', () => {
+        const sourceData = (typeof performersData !== 'undefined' && performersData) ? performersData : [];
+        if (!sourceData || sourceData.length === 0) {
+          alert('尚未載入演繹人員資料庫！');
+          return;
+        }
+
+        const selectedCat = batchCategorySelect ? batchCategorySelect.value : 'all';
+        let targetList = [];
+        if (selectedCat === 'all') {
+          targetList = sourceData;
+        } else {
+          targetList = sourceData.filter(p => (p.category || '未分組') === selectedCat);
+        }
+
+        if (targetList.length === 0) {
+          alert(`選取的組別【${selectedCat}】中沒有演繹人員！`);
+          return;
+        }
+
+        // 將人員身分證位置 (座標或ID) 填入輸入框，每行一筆
+        const coords = targetList.map(p => {
+          const f = getPerformerFields(p);
+          return f.coordinate || p.id || '';
+        }).filter(Boolean);
+
+        if (batchPrintInput) {
+          batchPrintInput.value = coords.join('\n');
+        }
+
+        // 自動觸發解析排版
+        if (parseBatchPrintBtn) {
+          parseBatchPrintBtn.click();
+        }
+      });
+    }
+
     function openBatchPrintModal() {
       if (!batchPrintModal) return;
       if (positionCardModal) positionCardModal.style.display = 'none';
       batchPrintModal.style.display = 'flex';
 
-      // 若目前已查詢某位演繹者且輸入框為空，自動預設填入
+      populateBatchCategorySelect();
+
+      // 若目前已查詢某位演繹者且輸入框為空，自動預設填入該演繹者座標
       if (batchPrintInput && !batchPrintInput.value.trim() && currentPerformer) {
         const fields = getPerformerFields(currentPerformer);
         batchPrintInput.value = fields.coordinate || currentPerformer.id || '';
@@ -6731,12 +6675,12 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    // 解析身分證位置並排版預覽 (A4 直向 3欄×4列，每頁 12 張)
+    // 解析身分證位置並排版預覽 (A4 直向 4欄×4列，每頁 16 張)
     if (parseBatchPrintBtn) {
       parseBatchPrintBtn.addEventListener('click', async () => {
         const rawText = batchPrintInput ? batchPrintInput.value.trim() : '';
         if (!rawText) {
-          alert('請先在輸入框中輸入或貼上身分證位置（座標/ID）！');
+          alert('請先在輸入框中輸入或貼上身分證位置（座標/ID），或點選上方「帶入名單並解析」！');
           return;
         }
 
@@ -6744,7 +6688,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (startBatchPrintBtn) startBatchPrintBtn.disabled = true;
         if (downloadBatchPdfBtn) downloadBatchPdfBtn.disabled = true;
         parseBatchPrintBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> 正在解析排版...`;
-        batchPrintPreviewWrapper.innerHTML = `<div class="slip-loading"><i class="fa-solid fa-spinner fa-spin"></i> 正在批次產出定位小卡與 A4 直向 3欄×4列 排版...</div>`;
+        batchPrintPreviewWrapper.innerHTML = `<div class="slip-loading"><i class="fa-solid fa-spinner fa-spin"></i> 正在批次產出定位小卡與 A4 直向 4欄×4列 排版...</div>`;
 
         try {
           // 1. 分割輸入 Tokens (換行、逗號、分號、空格)
@@ -6815,9 +6759,9 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
           }
 
-          const CARDS_PER_PAGE = 12; // 3 欄 × 4 列
+          const CARDS_PER_PAGE = 16; // 4 欄 × 4 列
           const totalPages = Math.ceil(matchedList.length / CARDS_PER_PAGE);
-          let statsHtml = `<span style="color: #10b981;"><i class="fa-solid fa-circle-check"></i> 成功解析 <strong>${matchedList.length}</strong> 筆名單，共排版為 <strong>${totalPages}</strong> 頁 A4 直向（每頁 3欄×4列 = 12張）</span>`;
+          let statsHtml = `<span style="color: #10b981;"><i class="fa-solid fa-circle-check"></i> 成功解析 <strong>${matchedList.length}</strong> 筆名單，共排版為 <strong>${totalPages}</strong> 頁 A4 直向（每頁 4欄×4列 = 16張）</span>`;
           if (notFoundTokens.length > 0) {
             statsHtml += ` <span style="color: #f59e0b; font-size: 11.5px;">(未找到 ${notFoundTokens.length} 筆: ${notFoundTokens.slice(0, 3).join(', ')}${notFoundTokens.length > 3 ? '...' : ''})</span>`;
           }
@@ -6834,7 +6778,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // 螢幕預覽頁 (A4 Portrait Preview)
             const previewPageBadge = document.createElement('div');
             previewPageBadge.className = 'a4-page-badge';
-            previewPageBadge.textContent = `A4 直向 第 ${pageIdx + 1} 頁 (共 ${totalPages} 頁 · 3欄×4列 · ${pagePerformers.length}/${CARDS_PER_PAGE} 張)`;
+            previewPageBadge.textContent = `A4 直向 第 ${pageIdx + 1} 頁 (共 ${totalPages} 頁 · 4欄×4列 · ${pagePerformers.length}/${CARDS_PER_PAGE} 張)`;
             batchPrintPreviewWrapper.appendChild(previewPageBadge);
 
             const previewPageEl = document.createElement('div');
@@ -6890,7 +6834,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    // 批次下載 PDF 檔 (多頁 A4 直向 3欄×4列)
+    // 批次下載 PDF 檔 (多頁 A4 直向 4欄×4列)
     if (downloadBatchPdfBtn) {
       downloadBatchPdfBtn.addEventListener('click', async () => {
         if (!batchParsedPerformers || batchParsedPerformers.length === 0) {
@@ -6916,19 +6860,19 @@ document.addEventListener('DOMContentLoaded', () => {
             compress: true
           });
 
-          const COLS = 3;
+          const COLS = 4;
           const ROWS = 4;
-          const CARDS_PER_PAGE = COLS * ROWS; // 12
+          const CARDS_PER_PAGE = COLS * ROWS; // 16
           const totalItems = batchParsedPerformers.length;
           const totalPages = Math.ceil(totalItems / CARDS_PER_PAGE);
 
           // A4 頁面安全邊界設定 (避免實體印表機不可列印區域裁切)
-          const marginX = 5.0; // 左右各保留 5.0mm 安全邊界
+          const marginX = 4.0; // 左右各保留 4.0mm 安全邊界
           const marginY = 5.0; // 上下各保留 5.0mm 安全邊界
-          const printableW = 210.0 - marginX * 2; // 200.0 mm
+          const printableW = 210.0 - marginX * 2; // 202.0 mm
           const printableH = 297.0 - marginY * 2; // 287.0 mm
 
-          // 單元格尺寸：3欄 x 4列 (66.67mm x 71.75mm)
+          // 單元格尺寸：4欄 x 4列 (50.5mm x 71.75mm)
           const cellW = printableW / COLS;
           const cellH = printableH / ROWS;
 

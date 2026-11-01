@@ -17,7 +17,7 @@ const FACING_HINTS_DATA = [
     section: '01 圓形',
     title: '【序】',
     cue: '巴利文唱頌無量義經',
-    facing: '面甲舞臺圓弧線 (轉腳夾線，合掌拿燈，不開燈)',
+    facing: '面甲舞臺夾線 (合掌拿燈，不開燈)',
     sessions: ['1112', '1113', '1114', '1115'],
     roles: ['all']
   },
@@ -40,8 +40,8 @@ const FACING_HINTS_DATA = [
   {
     section: '01 圓形',
     title: '【生】',
-    cue: '—',
-    facing: '面甲舞臺圓弧線',
+    cue: '侍衛：啟稟國王',
+    facing: '記得轉面向甲舞臺腳夾線 (母子均安)',
     sessions: ['1112', '1113', '1114', '1115'],
     roles: ['all']
   },
@@ -172,8 +172,16 @@ const FACING_HINTS_DATA = [
   {
     section: '02 行願',
     title: '【開經偈】',
-    cue: '—',
-    facing: '橘色壓縮線',
+    cue: '起步',
+    facing: '行~~願結束後迅速起身壓縮後轉面向甲舞臺',
+    sessions: ['1112', '1113', '1114', '1115'],
+    roles: ['all']
+  },
+  {
+    section: '02 行願',
+    title: '【開經偈】',
+    cue: '結束',
+    facing: '結束關燈起立，東西一轉向甲舞臺45度；東西二原隊形轉向甲舞臺；甲舞臺千手迅速下舞臺',
     sessions: ['1112', '1113', '1114', '1115'],
     roles: ['all']
   },
@@ -932,7 +940,7 @@ const FACING_HINTS_DATA = [
     section: '11 六瑞相',
     title: '【祈禱】',
     cue: '前奏',
-    facing: '前奏轉乙舞台，腳頂線',
+    facing: '前奏轉乙舞台腳頂線，改開黃燈',
     sessions: ['1112', '1113', '1114', '1115'],
     roles: ['all']
   },

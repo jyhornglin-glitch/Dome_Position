@@ -775,7 +775,7 @@
                 <div class="choice-icon"><i class="fa-solid fa-table-columns"></i></div>
                 <div class="choice-info">
                   <div class="choice-title">不合併 <span class="badge-tag">三欄完整版</span></div>
-                  <div class="choice-desc">重現三欄排版，完整顯示 23 步驟、專屬貼圖與蓮花燈號</div>
+                  <div class="choice-desc">重現三欄排版，完整逐步顯示各步驟定位座標</div>
                 </div>
                 <div class="choice-arrow"><i class="fa-solid fa-chevron-right"></i></div>
               </button>
@@ -818,20 +818,31 @@
       <div id="batchPrintModal" class="modal-overlay" style="display: none;">
         <div class="modal-container batch-print-modal-container">
           <div class="modal-header">
-            <h3><i class="fa-solid fa-print"></i> 批次列印個人定位小卡 (A4 直向 3欄×4列)</h3>
+            <h3><i class="fa-solid fa-print"></i> 批次列印個人定位小卡 (A4 直向 4欄×4列)</h3>
             <button id="closeBatchPrintModalBtn" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
           </div>
           <div class="batch-print-body">
             <div class="batch-print-instructions">
               <i class="fa-solid fa-circle-info"></i>
-              <span>請在下方貼上或輸入<strong>身分證位置 (座標/ID)</strong>，系統將自動解析並排版為 <strong>A4 直向 3欄×4列（每頁 12 張）</strong>：</span>
+              <span>可直接選擇<strong>全區或指定組別</strong>整批匯出，或在下方貼上身分證位置 (座標/ID)，自動排版為 <strong>A4 直向 4欄×4列（每頁 16 張）</strong>：</span>
+            </div>
+            <div class="batch-quick-bar">
+              <div class="batch-quick-select-group">
+                <label for="batchCategorySelect"><i class="fa-solid fa-users"></i> 名單來源：</label>
+                <select id="batchCategorySelect" class="batch-category-select">
+                  <option value="all">全區所有演繹人員 (全部組別)</option>
+                </select>
+              </div>
+              <button id="batchLoadCategoryBtn" class="control-btn action-btn-blue batch-load-btn" type="button">
+                <i class="fa-solid fa-arrow-down-to-square"></i> 帶入名單並解析
+              </button>
             </div>
             <div class="batch-input-wrapper">
-              <textarea id="batchPrintInput" rows="5" placeholder="例如：&#10;4-50&#10;2-49&#10;11-44&#10;1.5-53.2&#10;（支援換行、逗號或空格分隔多筆）"></textarea>
+              <textarea id="batchPrintInput" rows="5" placeholder="例如：&#10;4-50&#10;2-49&#10;11-44&#10;1.5-53.2&#10;（支援換行、逗號或空格分隔多筆，或使用上方快速帶入）"></textarea>
             </div>
             <div class="batch-print-controls">
               <div id="batchPrintStats" class="batch-print-stats">
-                <span class="stats-badge"><i class="fa-solid fa-list-check"></i> 請輸入清單後點擊「解析名單與預覽」</span>
+                <span class="stats-badge"><i class="fa-solid fa-list-check"></i> 請選擇名單來源或輸入清單後點擊「解析名單與預覽」</span>
               </div>
               <div class="batch-print-btn-group">
                 <button id="parseBatchPrintBtn" class="control-btn action-btn-blue" type="button">
@@ -848,7 +859,7 @@
             <div class="batch-print-preview-wrapper" id="batchPrintPreviewWrapper">
               <div class="batch-empty-placeholder">
                 <i class="fa-solid fa-file-lines"></i>
-                <p>輸入身分證位置並點擊「解析名單與預覽」後，將在此呈現 A4 (12格) 排版預覽</p>
+                <p>選擇名單來源或輸入身分證位置並解析後，將在此呈現 A4 (16格) 排版預覽</p>
               </div>
             </div>
           </div>

@@ -16,11 +16,13 @@ import xml.etree.ElementTree as ET
 DOCX_CARD = "1007小卡關鍵字提示.docx" if os.path.exists("1007小卡關鍵字提示.docx") else (
     "0909小卡關鍵字提示.docx" if os.path.exists("0909小卡關鍵字提示.docx") else "小卡關鍵字提示.docx"
 )
-DOCX_ACTION = "動作提示1012.docx" if os.path.exists("動作提示1012.docx") else (
-    "動作提示1007.docx" if os.path.exists("動作提示1007.docx") else (
-        "動作提示0923.docx" if os.path.exists("動作提示0923.docx") else (
-            "動作提示0916.docx" if os.path.exists("動作提示0916.docx") else (
-                "動作提示0909.docx" if os.path.exists("動作提示0909.docx") else "動作提示.docx"
+DOCX_ACTION = "動作提示1101.docx" if os.path.exists("動作提示1101.docx") else (
+    "動作提示1012.docx" if os.path.exists("動作提示1012.docx") else (
+        "動作提示1007.docx" if os.path.exists("動作提示1007.docx") else (
+            "動作提示0923.docx" if os.path.exists("動作提示0923.docx") else (
+                "動作提示0916.docx" if os.path.exists("動作提示0916.docx") else (
+                    "動作提示0909.docx" if os.path.exists("動作提示0909.docx") else "動作提示.docx"
+                )
             )
         )
     )
@@ -294,8 +296,10 @@ def build_card_hints():
         zim_sheng['title'] = '11/14：【辛巴威-生生世世都在菩提中】 面向非洲陸地中心'
         zim_sheng['details'] = [
             {"type": "text", "content": "OS: 現在新冠疫情...熱食不能停(開黃燈合十)!慈善不能停!"},
-            {"type": "text", "content": "我衷心發願!往生之後要埋在辛巴威，五生五世都要出生在這裡翻轉貧窮"},
-            {"type": "text", "content": "生生世世守護辛巴威"}
+            {"type": "text", "content": "立地藏王菩薩的願(藍衣出腳合十往上) 但願眾生得離苦(白衣出腳合十往上)"},
+            {"type": "text", "content": "就算眼睛失明，腳步也不能停 (藍衣指尖相對矇眼；白衣跑)"},
+            {"type": "text", "content": "我真心發願我的骨灰要撒在辛巴威這片土地上，生生世世都要出生在這裡翻轉貧窮"},
+            {"type": "text", "content": "生生世世 守護辛巴威(收、轉法師45、開綠燈放口袋)"}
         ]
         # Refine Zimbabwe Ji Zhu Yu
         zim_ji['title'] = '11/14：【辛巴威-髻珠喻經文】 面法師45度'
@@ -381,14 +385,15 @@ def build_card_hints():
         {
             "title": "【慈濟小行星】",
             "details": [
+                {"type": "text", "content": "上人：人人這腦中有一塊叫做慈悲利他的區域。在我們心腦裏面，我們要救人的力量，原來是那一點一滴的累積，只要我們方向對，點滴都可以幫助人!"},
                 {"type": "text", "content": "浩瀚的天空有顆慈濟小行星 在無垠的宇宙繞著太陽系運行"},
                 {"type": "text", "content": "上人感恩開示：小星星會合亮麗星河，讓天地調順平安。慈濟小行星 化剎那為永恆"}
             ]
         },
         {
-            "title": "【祈禱】 前奏轉乙舞台，腳頂線",
+            "title": "【祈禱】 前奏轉乙舞台腳頂線，改開黃燈",
             "details": [
-                {"type": "text", "content": "前奏轉乙舞台，腳頂線"},
+                {"type": "text", "content": "前奏轉乙舞台腳頂線，改開黃燈"},
                 {"type": "text", "content": "上人開示：天天祈禱 淨化人心、祥和社會、天下無災難"},
                 {"type": "text", "content": "祈求平安吉祥滿人(右併轉90度)間(右併轉90度)"},
                 {"type": "text", "content": "用心(舉高) 祈禱 但願人人(慢慢收) 牽手心連心 開啟光明大愛"},

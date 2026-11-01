@@ -17,11 +17,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "全場萬人齊聲唱頌梵唄"
-        },
-        {
-          "type": "text",
-          "content": "面向甲舞台圓弧線"
+          "content": "面向甲舞台夾線"
         },
         {
           "type": "text",
@@ -109,11 +105,11 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "text",
-          "content": "國王：昭告天下，本王要大肆慶祝"
+          "content": "侍衛：啟稟國王(記得轉面向甲舞台腳夾線) 母子均安"
         },
         {
           "type": "text",
-          "content": "隨從：遵命！"
+          "content": "國王：太好了 太好了 昭告全境，本王要大肆慶祝 遵命"
         },
         {
           "type": "text",
@@ -175,7 +171,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "OS：人註定會老，真是「苦啊」!"
+          "content": "OS：人註定會老，真是苦「啊」!"
         }
       ]
     },
@@ -211,7 +207,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "OS：人一旦得病，更是「苦啊」!"
+          "content": "OS：人一旦得病，更是苦「啊」!"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_5.jpg"
         }
       ]
     },
@@ -227,7 +227,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_5.png"
+          "src": "images/action_hints/hint_6.png"
         },
         {
           "type": "text",
@@ -259,7 +259,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_6.jpg"
+          "src": "images/action_hints/hint_7.jpg"
         }
       ]
     },
@@ -275,7 +275,11 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_7.png"
+          "src": "images/action_hints/hint_8.png"
+        },
+        {
+          "type": "text",
+          "content": "為應菩薩(轉面向乙舞台圓心)大根機"
         },
         {
           "type": "text",
@@ -311,7 +315,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_8.jpg"
+          "src": "images/action_hints/hint_9.jpg"
         }
       ]
     },
@@ -321,7 +325,15 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "text",
-          "content": "(音樂前奏合掌高跪)法師：佛陀(坐跪)為一大事因緣來人間，教導眾生行菩薩道，從靈鷲法脈，到慈濟一甲子的人間力行"
+          "content": "~法螺聲~ (合掌高跪)"
+        },
+        {
+          "type": "text",
+          "content": "~咚咚咚~(坐跪)"
+        },
+        {
+          "type": "text",
+          "content": "法師：佛陀為一大事因緣來人間，教導眾生行菩薩道，從靈鷲法脈，到慈濟一甲子的人間力行"
         },
         {
           "type": "text",
@@ -329,7 +341,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "說法景象 經章躍然"
+          "content": "說法景象  經章躍然"
         },
         {
           "type": "text",
@@ -345,11 +357,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "彷若實境再現"
+          "content": "彷若實境再現 彷若實境(全體大聲唱且雙手平出)再現(雙手平上)"
         },
         {
-          "type": "text",
-          "content": "彷若實境(全體大聲唱且雙手平出)再現(雙手平上)"
+          "type": "image",
+          "src": "images/action_hints/hint_10.jpg"
         }
       ]
     }
@@ -371,7 +383,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "鳩摩羅什譯經：我今稽首盡無疑 翻譯佛法 佛法永傳"
+          "content": "鳩摩羅什譯經：…誓將烽火化紅蓮 盡在經典萬千言 翻譯佛法 佛法永傳"
         },
         {
           "type": "text",
@@ -387,11 +399,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_9.png"
+          "src": "images/action_hints/hint_11.png"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_10.png"
+          "src": "images/action_hints/hint_12.png"
         },
         {
           "type": "text",
@@ -431,27 +443,19 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_11.jpg"
+          "src": "images/action_hints/hint_13.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_12.jpg"
+          "src": "images/action_hints/hint_14.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_13.png"
+          "src": "images/action_hints/hint_15.png"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_14.png"
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_15.jpg"
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_16.jpg"
+          "src": "images/action_hints/hint_16.png"
         },
         {
           "type": "image",
@@ -460,6 +464,14 @@ const ACTION_HINTS_DATA = {
         {
           "type": "image",
           "src": "images/action_hints/hint_18.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_19.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_20.jpg"
         }
       ]
     },
@@ -469,31 +481,23 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_19.png"
+          "src": "images/action_hints/hint_21.png"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_20.jpg"
+          "src": "images/action_hints/hint_22.jpg"
         },
         {
           "type": "text",
-          "content": "優人音效"
+          "content": "行~~願(結束後迅速起身壓縮後轉面向甲舞台)"
         },
         {
           "type": "text",
-          "content": "第一聲「哐」回正、 手放大腿二側"
+          "content": "千百億劫(合掌)以來，仿若實境再現"
         },
         {
           "type": "text",
-          "content": "第二聲「哐」不合掌轉走，合併成開經偈隊形"
-        },
-        {
-          "type": "text",
-          "content": "千百億劫以來(合掌)，仿若實境再現"
-        },
-        {
-          "type": "text",
-          "content": "仿若實境(拿燈)再「現」(開綠燈)"
+          "content": "仿若(拿燈)實境再「現」(開綠燈)"
         },
         {
           "type": "text",
@@ -501,15 +505,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "第一聲「哐」右後轉向甲舞台"
-        },
-        {
-          "type": "text",
-          "content": "第二聲「哐」頭抬高、腰挺直"
-        },
-        {
-          "type": "text",
-          "content": "第三聲「哐」"
+          "content": "音樂前奏(頭抬高、腰挺直)"
         },
         {
           "type": "text",
@@ -528,12 +524,8 @@ const ACTION_HINTS_DATA = {
           "content": "願解如來真實義"
         },
         {
-          "type": "image",
-          "src": "images/action_hints/hint_21.jpg"
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_22.jpg"
+          "type": "text",
+          "content": "(結束關燈起立，東西一轉向甲舞台45度；東西二原隊形轉向甲舞台；甲舞台上的千手迅速下舞台)"
         },
         {
           "type": "image",
@@ -542,6 +534,14 @@ const ACTION_HINTS_DATA = {
         {
           "type": "image",
           "src": "images/action_hints/hint_24.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_25.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_26.jpg"
         }
       ]
     }
@@ -559,11 +559,11 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_25.jpg"
+          "src": "images/action_hints/hint_27.jpg"
         },
         {
           "type": "text",
-          "content": "OS: 只要有人間菩薩，貧窮與苦難的人，就有機會得到救助，我要把佛法推向人間"
+          "content": "OS: 我很震撼(轉面向甲舞台45度)!原來佛法可以生活化，原來菩薩就在人間，只要有人間菩薩，貧窮與苦難的人，就有機會得到救助，我要把佛法推向人間"
         },
         {
           "type": "text",
@@ -591,7 +591,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_26.png"
+          "src": "images/action_hints/hint_28.png"
         }
       ]
     }
@@ -609,7 +609,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_27.jpg"
+          "src": "images/action_hints/hint_29.jpg"
         },
         {
           "type": "text",
@@ -661,7 +661,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_28.jpg"
+          "src": "images/action_hints/hint_30.jpg"
         }
       ]
     }
@@ -679,15 +679,15 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_29.jpg"
+          "src": "images/action_hints/hint_31.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_30.jpg"
+          "src": "images/action_hints/hint_32.jpg"
         },
         {
           "type": "text",
-          "content": "媽媽跟胎中的孩子不知是生還是死(換LOGO隊形) 理性 理性 理性。"
+          "content": "媽媽跟胎中的孩子，「不知是生還是死」(換LOGO隊形) 理性 理性 理性。"
         },
         {
           "type": "text",
@@ -695,7 +695,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "同年，印順導師要 上人前往嘉義的妙雲蘭若，但三十位家庭主婦連署慰留，師父 我們需要您(大聲唸並合十轉面向正確方向)，如果你們願意幫助我(開燈/需要者拿花)做救濟的工作，我就永遠不離開花蓮(跪/預備動作)"
+          "content": "同年，印順導師要 上人前往嘉義的妙雲蘭若，但三十位家庭主婦連署慰留，師父 我們需要您(大聲唸並轉向抬頭看L3 上人休息區)，如果(轉回演繹面向、開燈/需要者拿花))你們願意幫助我做救濟的工作，我就永遠「不離開花蓮」(跪/預備動作)"
         },
         {
           "type": "text",
@@ -745,7 +745,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_31.png"
+          "src": "images/action_hints/hint_33.png"
         }
       ]
     },
@@ -771,11 +771,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_32.png"
+          "src": "images/action_hints/hint_34.png"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_33.jpg"
+          "src": "images/action_hints/hint_35.jpg"
         }
       ]
     }
@@ -793,11 +793,11 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_34.jpg"
+          "src": "images/action_hints/hint_36.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_35.jpg"
+          "src": "images/action_hints/hint_37.jpg"
         }
       ]
     },
@@ -845,7 +845,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_36.jpg"
+          "src": "images/action_hints/hint_38.jpg"
         },
         {
           "type": "text",
@@ -853,7 +853,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "這是我的願，你吃我的肉啃我的骨，彼此結下師徒法緣，但願將來一起為「天下」的苦難人付出→開燈；要跪的跪。"
+          "content": "這是我的願，你吃我的肉啃我的骨，彼此結下師徒法緣，「但願」→開燈；要跪的跪。"
+        },
+        {
+          "type": "text",
+          "content": "將來一起為天下的苦難人付出"
         },
         {
           "type": "text",
@@ -901,7 +905,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_37.jpg"
+          "src": "images/action_hints/hint_39.jpg"
         }
       ]
     }
@@ -919,11 +923,11 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_38.jpg"
+          "src": "images/action_hints/hint_40.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_39.jpg"
+          "src": "images/action_hints/hint_41.jpg"
         }
       ]
     },
@@ -949,7 +953,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_40.jpg"
+          "src": "images/action_hints/hint_42.jpg"
         }
       ]
     },
@@ -965,7 +969,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_41.jpg"
+          "src": "images/action_hints/hint_43.jpg"
         }
       ]
     },
@@ -975,7 +979,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "text",
-          "content": "OS:師父您怎麼說，「我怎麼做」(上舞台者出發，到位直接面向乙舞台)"
+          "content": "OS:師父您怎麼說，「我怎麼做」(上舞台者出發，到位先向甲舞台)"
         },
         {
           "type": "text",
@@ -983,7 +987,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "蛤?三千萬還不到？不過，「萬里長城」(白色轉向法師方向，藍色轉向甲舞台)也是從一塊磚開始的。"
+          "content": "蛤?三千萬還不到？不過，「萬里長城」(舞台、白色轉向法師方向，藍色轉向甲舞台)也是從一塊磚開始的。"
         },
         {
           "type": "text",
@@ -1019,7 +1023,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_42.png"
+          "src": "images/action_hints/hint_44.png"
         }
       ]
     },
@@ -1035,7 +1039,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_43.jpg"
+          "src": "images/action_hints/hint_45.jpg"
         }
       ]
     },
@@ -1043,6 +1047,14 @@ const ACTION_HINTS_DATA = {
       "title": "【德行品梵唄】",
       "videos": [],
       "details": [
+        {
+          "type": "text",
+          "content": "誓願度眾生 誓願斷煩惱"
+        },
+        {
+          "type": "text",
+          "content": "誓願學法門 誓願「成佛道」(轉面向乙舞台腳頂線)"
+        },
         {
           "type": "text",
           "content": "人生最苦 莫過於病苦！"
@@ -1081,7 +1093,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_44.jpg"
+          "src": "images/action_hints/hint_46.jpg"
         },
         {
           "type": "text",
@@ -1089,23 +1101,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_45.jpg"
-        },
-        {
-          "type": "text",
-          "content": "11/13："
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_46.jpg"
-        },
-        {
-          "type": "text",
-          "content": "11/13："
-        },
-        {
-          "type": "image",
           "src": "images/action_hints/hint_47.jpg"
+        },
+        {
+          "type": "text",
+          "content": "11/13："
         },
         {
           "type": "image",
@@ -1113,11 +1113,23 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "11/14："
+          "content": "11/13："
         },
         {
           "type": "image",
           "src": "images/action_hints/hint_49.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_50.jpg"
+        },
+        {
+          "type": "text",
+          "content": "11/14："
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_51.jpg"
         },
         {
           "type": "text",
@@ -1125,20 +1137,42 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_50.jpg"
-        },
-        {
-          "type": "image",
           "src": "images/action_hints/hint_52.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_53.jpg"
+          "src": "images/action_hints/hint_54.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_55.jpg"
         }
       ]
     }
   ],
   "daChuanShi": [
+    {
+      "title": "11/12：【花慈.中西醫精準(羅倫佐)】",
+      "videos": [],
+      "details": [
+        {
+          "type": "text",
+          "content": "這是什麼病 21歲陽光青年，熱愛運動，打球、擊劍樣樣行！~~~~~"
+        },
+        {
+          "type": "text",
+          "content": "因為每一個生命，都值得我們努力到最後一刻！"
+        },
+        {
+          "type": "text",
+          "content": "「我可以唱歌了」(拿燈不開)！ 我可以重新拿起畫筆。"
+        },
+        {
+          "type": "text",
+          "content": "「像這棵小樹一樣」(開綠燈舉高)，是你們照著我，讓我重新站起來。(暗場關綠燈)"
+        }
+      ]
+    },
     {
       "title": "11/12：【無醫村-擁抱蒼生】",
       "videos": [],
@@ -1297,7 +1331,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_51.jpg"
+          "src": "images/action_hints/hint_53.jpg"
         }
       ]
     },
@@ -1369,7 +1403,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_54.jpg"
+          "src": "images/action_hints/hint_56.jpg"
         }
       ]
     },
@@ -1427,7 +1461,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_55.png"
+          "src": "images/action_hints/hint_57.png"
         }
       ]
     },
@@ -1443,7 +1477,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_56.png"
+          "src": "images/action_hints/hint_58.png"
         }
       ]
     },
@@ -1513,7 +1547,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_57.png"
+          "src": "images/action_hints/hint_59.png"
         }
       ]
     }
@@ -1536,7 +1570,17 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_58.png"
+          "src": "images/action_hints/hint_60.png"
+        }
+      ]
+    },
+    {
+      "title": "【護專緣起】os來，喝酒!喝酒!喝酒!喝酒!喝酒!喝酒!心情不好喝酒就好了啦，這個孩子，還來不及參加畢業典禮，「就已經被賣到西部了」(合十轉乙舞台圓心)。如果讓他有一技之長，就可以謀生，成為白衣大士更可以為部落服務",
+      "videos": [],
+      "details": [
+        {
+          "type": "text",
+          "content": "法師：所發慈悲  明諦不虛 苦既拔已  「復為」(東西二朝甲舞台腳夾線)說法"
         }
       ]
     },
@@ -1574,19 +1618,19 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_59.jpg"
+          "src": "images/action_hints/hint_61.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_60.png"
+          "src": "images/action_hints/hint_62.png"
         }
       ]
     },
     {
-      "title": "21.無量易經終曲~無語良師VCR",
+      "title": "21.無量義經終曲~無語良師VCR",
       "videos": [
         {
-          "title": "無量易經終曲~無語良師VCR示範影片",
+          "title": "無量義經終曲~無語良師VCR示範影片",
           "url": "https://youtu.be/N6cBLAu1few?si=_84i2oiVtOnDmkBx",
           "videoId": "N6cBLAu1few"
         }
@@ -1594,7 +1638,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_61.png"
+          "src": "images/action_hints/hint_63.png"
         }
       ]
     },
@@ -1628,7 +1672,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_62.jpg"
+          "src": "images/action_hints/hint_64.jpg"
         }
       ]
     },
@@ -1649,7 +1693,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_63.png"
+          "src": "images/action_hints/hint_65.png"
         }
       ]
     },
@@ -1679,11 +1723,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_64.jpg"
+          "src": "images/action_hints/hint_66.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_65.jpg"
+          "src": "images/action_hints/hint_67.jpg"
         }
       ]
     },
@@ -1704,7 +1748,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_66.png"
+          "src": "images/action_hints/hint_68.png"
         }
       ]
     },
@@ -1714,7 +1758,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "text",
-          "content": "OS: 2000年(壓縮)慈濟創辦中小學完成完全教育，將品德向下紮根，融入(轉面向法師)生活教育"
+          "content": "OS: 2000年慈濟創辦中小學(拿花合十壓縮，到位時直接轉向法師；11/12場次記得開綠燈)完成完全教育，將品德向下紮根，融入生活教育"
         },
         {
           "type": "text",
@@ -1746,11 +1790,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_67.png"
+          "src": "images/action_hints/hint_69.png"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_68.png"
+          "src": "images/action_hints/hint_70.png"
         }
       ]
     },
@@ -1771,7 +1815,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_69.png"
+          "src": "images/action_hints/hint_71.png"
         }
       ]
     },
@@ -1781,7 +1825,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "text",
-          "content": "OS:慈濟的完全教育，以慈悲喜捨為校訓，畢業典禮即是教育人文(轉面向甲舞台)的展現"
+          "content": "OS:慈濟的「完全教育」(東西一朝甲舞台腳夾線)，以慈悲喜捨為校訓，畢業典禮即是「教育人文」(轉面向甲舞台)的展現"
         },
         {
           "type": "text",
@@ -1817,11 +1861,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_70.png"
+          "src": "images/action_hints/hint_72.png"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_71.png"
+          "src": "images/action_hints/hint_73.png"
         }
       ]
     },
@@ -1842,7 +1886,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_72.png"
+          "src": "images/action_hints/hint_74.png"
         }
       ]
     },
@@ -1888,11 +1932,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_73.png"
+          "src": "images/action_hints/hint_75.png"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_74.png"
+          "src": "images/action_hints/hint_76.png"
         }
       ]
     },
@@ -1908,7 +1952,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_75.png"
+          "src": "images/action_hints/hint_77.png"
         }
       ]
     },
@@ -1916,6 +1960,10 @@ const ACTION_HINTS_DATA = {
       "title": "【曲目：藥草喻】",
       "videos": [],
       "details": [
+        {
+          "type": "text",
+          "content": "上人：「這幾十年來」(拿花合十、東西二朝乙舞台圓心腳頂線)社會很平靜，跟你們教聯會不是沒關係喔!你們對學生那種的師生之情，學生被老師影響，改變了他的一生"
+        },
         {
           "type": "text",
           "content": "藥草分三等"
@@ -1958,7 +2006,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_76.png"
+          "src": "images/action_hints/hint_78.png"
         }
       ]
     }
@@ -1976,7 +2024,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_77.png"
+          "src": "images/action_hints/hint_79.png"
         }
       ]
     },
@@ -2030,7 +2078,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_78.jpg"
+          "src": "images/action_hints/hint_80.jpg"
         }
       ]
     },
@@ -2076,7 +2124,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_79.jpg"
+          "src": "images/action_hints/hint_81.jpg"
         }
       ]
     }
@@ -2091,12 +2139,7 @@ const ACTION_HINTS_DATA = {
           "videoId": "oWOkGfo1HaA"
         }
       ],
-      "details": [
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_80.png"
-        }
-      ]
+      "details": []
     },
     {
       "title": "【慈誠隊歌】",
@@ -2144,11 +2187,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_81.png"
+          "src": "images/action_hints/hint_82.png"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_82.png"
+          "src": "images/action_hints/hint_83.png"
         }
       ]
     },
@@ -2164,7 +2207,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_83.png"
+          "src": "images/action_hints/hint_84.png"
         }
       ]
     },
@@ -2202,7 +2245,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_84.png"
+          "src": "images/action_hints/hint_85.png"
         }
       ]
     },
@@ -2218,7 +2261,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_85.png"
+          "src": "images/action_hints/hint_86.png"
         }
       ]
     },
@@ -2260,7 +2303,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_86.jpg"
+          "src": "images/action_hints/hint_87.jpg"
         }
       ]
     },
@@ -2276,7 +2319,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_87.png"
+          "src": "images/action_hints/hint_88.png"
         }
       ]
     },
@@ -2286,7 +2329,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "text",
-          "content": "用鼓掌的雙手(藍衣合掌) 做環保(轉向自己箭頭方向)"
+          "content": "我們要用鼓掌的雙手(藍衣合掌) 做環保(轉向自己箭頭方向)"
         },
         {
           "type": "text",
@@ -2322,7 +2365,57 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_88.jpg"
+          "src": "images/action_hints/hint_89.jpg"
+        }
+      ]
+    },
+    {
+      "title": "【環保—環保志工見證】",
+      "videos": [],
+      "details": [
+        {
+          "type": "text",
+          "content": "喔!這個環保磚是怎麼做的? 這環保磚就是咱喝過的紙杯，把它們洗洗乾淨，回收再利用，喔~「好~神~奇~」(邊唸邊轉向主機板方向)"
+        },
+        {
+          "type": "text",
+          "content": "彎腰做環保"
+        },
+        {
+          "type": "text",
+          "content": "抬頭說環保"
+        },
+        {
+          "type": "text",
+          "content": "天天做環保"
+        },
+        {
+          "type": "text",
+          "content": "沒有時間老"
+        },
+        {
+          "type": "text",
+          "content": "------以下大聲喊------"
+        },
+        {
+          "type": "text",
+          "content": "垃圾變黃金(白衣出右腳雙手平舉高)"
+        },
+        {
+          "type": "text",
+          "content": "黃金變愛心(藍衣出右腳雙手平舉高))"
+        },
+        {
+          "type": "text",
+          "content": "愛心化清流(白衣左後轉180度)"
+        },
+        {
+          "type": "text",
+          "content": "清流繞全球(藍衣左後轉180度)"
+        },
+        {
+          "type": "text",
+          "content": "啊繞(收右腳閃) ~全~球~(結束馬上轉面甲45)"
         }
       ]
     },
@@ -2338,7 +2431,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_89.png"
+          "src": "images/action_hints/hint_90.png"
         }
       ]
     },
@@ -2428,18 +2521,18 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_90.jpg"
+          "src": "images/action_hints/hint_91.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_91.png"
+          "src": "images/action_hints/hint_92.png"
         }
       ]
     }
   ],
   "fiveContinents1": [
     {
-      "title": "35.開經書",
+      "title": "36.開經書",
       "videos": [
         {
           "title": "東班",
@@ -2463,7 +2556,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_98.jpg"
+          "src": "images/action_hints/hint_99.jpg"
         }
       ]
     },
@@ -2473,7 +2566,11 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "text",
-          "content": "啊!我想到了(台灣上舞台；法海AB開綠燈，白衣合掌拿燈、藍衣合掌)，今天的五毛錢還沒有丟進去。上人啊!我要救人啦!原來日存五毛錢已成為她的習慣，種下生生世世我要救人的基因。"
+          "content": "老菩薩:唉，怎麼了，是什麼事沒做嗎?怎麼睡不著?"
+        },
+        {
+          "type": "text",
+          "content": "啊!「我想到了」(台灣上舞台；法海AB開綠燈，白衣合掌拿燈、藍衣合掌)，今天的五毛錢還沒有丟進去。上人啊!我要救人啦!原來日存五毛錢已成為她的習慣，種下生生世世我要救人的基因。"
         },
         {
           "type": "text",
@@ -2497,16 +2594,16 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "咚咚咚(轉向下一個功德品的方向)"
+          "content": "咚咚咚(關燈轉向下一個功德品的方向)"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_99.jpg"
+          "src": "images/action_hints/hint_100.jpg"
         }
       ]
     },
     {
-      "title": "11/12：40.台灣救災集錦",
+      "title": "11/12：36. 台灣救災集錦",
       "videos": [
         {
           "title": "[功德品] 第五功德‧台灣救災集錦",
@@ -2516,15 +2613,9 @@ const ACTION_HINTS_DATA = {
       ],
       "details": [
         {
-          "type": "image",
-          "src": "images/action_hints/hint_146.jpg"
-        }
-      ]
-    },
-    {
-      "title": "11/12：【曲目：第五功德】",
-      "videos": [],
-      "details": [
+          "type": "text",
+          "content": "【曲目：第五功德】"
+        },
         {
           "type": "text",
           "content": "第五功德難思議"
@@ -2540,14 +2631,22 @@ const ACTION_HINTS_DATA = {
         {
           "type": "text",
           "content": "眾生信服得歡喜"
-        },
+        }
+      ]
+    },
+    {
+      "title": "11/12：37.台灣救災集錦",
+      "videos": [
         {
-          "type": "text",
-          "content": "11/12："
-        },
+          "title": "[功德品] 第五功德‧台灣救災集錦",
+          "url": "https://www.youtube.com/watch?v=aNi9Y8qbZp0&list=PLbIvC-A2H2ko",
+          "videoId": "aNi9Y8qbZp0"
+        }
+      ],
+      "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_147.jpg"
+          "src": "images/action_hints/hint_136.jpg"
         }
       ]
     },
@@ -2589,11 +2688,55 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_148.jpg"
+          "src": "images/action_hints/hint_137.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_149.jpg"
+          "src": "images/action_hints/hint_138.jpg"
+        }
+      ]
+    },
+    {
+      "title": "11/12：38.約旦",
+      "videos": [
+        {
+          "title": "[功德品] 張起大愛的風帆‧約旦(法海)",
+          "url": "https://www.youtube.com/watch?v=MD8To93EY0I&list=PLbIvC-A2H2ko",
+          "videoId": "MD8To93EY0I"
+        }
+      ],
+      "details": [
+        {
+          "type": "text",
+          "content": "【曲目1：第三功德】"
+        },
+        {
+          "type": "text",
+          "content": "第三功德難思議"
+        },
+        {
+          "type": "text",
+          "content": "自在度人顯願力"
+        },
+        {
+          "type": "text",
+          "content": "雖有煩擾無煩惱"
+        },
+        {
+          "type": "text",
+          "content": "雖有生死無畏懼"
+        },
+        {
+          "type": "text",
+          "content": "11/12："
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_139.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_140.jpg"
         }
       ]
     },
@@ -2609,7 +2752,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_150.jpg"
+          "src": "images/action_hints/hint_141.jpg"
         }
       ]
     },
@@ -2635,11 +2778,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_151.jpg"
+          "src": "images/action_hints/hint_142.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_152.jpg"
+          "src": "images/action_hints/hint_143.jpg"
         }
       ]
     }
@@ -2681,7 +2824,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_92.jpg"
+          "src": "images/action_hints/hint_93.jpg"
         }
       ]
     },
@@ -2721,12 +2864,42 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_93.jpg"
+          "src": "images/action_hints/hint_94.jpg"
         }
       ]
     },
     {
-      "title": "11/13：34.富中之富A",
+      "title": "34.第一功德",
+      "videos": [],
+      "details": [
+        {
+          "type": "text",
+          "content": "(前奏合掌轉向法師45)"
+        },
+        {
+          "type": "text",
+          "content": "第一功德難思議"
+        },
+        {
+          "type": "text",
+          "content": "道源功德由信起"
+        },
+        {
+          "type": "text",
+          "content": "是經能令諸菩薩"
+        },
+        {
+          "type": "text",
+          "content": "未發心者能發(右手在右肩前握拳)心(右手伸直舉高)"
+        },
+        {
+          "type": "text",
+          "content": "結束轉向甲舞台45"
+        }
+      ]
+    },
+    {
+      "title": "11/13：35.富中之富A",
       "videos": [
         {
           "title": "[功德品] 富中之富 A",
@@ -2785,12 +2958,12 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_94.png"
+          "src": "images/action_hints/hint_95.png"
         }
       ]
     },
     {
-      "title": "11/15：34.富中之富A",
+      "title": "11/15：35.富中之富A",
       "videos": [
         {
           "title": "[功德品] 富中之富 A",
@@ -2853,84 +3026,16 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_95.png"
-        }
-      ]
-    },
-    {
-      "title": "11/12：34.富中之富B",
-      "videos": [
-        {
-          "title": "[功德品] 富中之富 B",
-          "url": "https://www.youtube.com/watch?v=14EMlfGGBXY&list=PLbIvC-A2H2ko",
-          "videoId": "14EMlfGGBXY"
-        }
-      ],
-      "details": [
-        {
-          "type": "text",
-          "content": "【曲目：彌勒問】"
-        },
-        {
-          "type": "text",
-          "content": "os那~什麼是富中之富啊，開啟心靈的富有啊!"
-        },
-        {
-          "type": "text",
-          "content": "我見彼土諸菩薩 為求佛道行布施"
-        },
-        {
-          "type": "text",
-          "content": "這些實業家的菩薩身影，個個放下身段！災區發放，幫災民扛大米。還有新馬實業家，放下事業，回報佛恩。"
-        },
-        {
-          "type": "text",
-          "content": "金銀瑪瑙與寶飾車馬華蓋摩尼珠"
-        },
-        {
-          "type": "text",
-          "content": "你看!這些實業家夫人舉辦了一場又一場珠寶字畫義賣耶! 為善不欲人知，只求 上人 「ㄇㄞˋ煩惱」"
-        },
-        {
-          "type": "text",
-          "content": "又見菩薩利眾生願捨妻子與國土"
-        },
-        {
-          "type": "text",
-          "content": "溫居士參與 921 震災，他還捐一萬多坪土地蓋靜思堂欸！他說，留財產給子孫，不如留德給子孫，以善行做為傳家寶。"
-        },
-        {
-          "type": "text",
-          "content": "為救眾生諸病苦頭目髓腦亦樂施"
-        },
-        {
-          "type": "text",
-          "content": "這位航運界的鉅子李爺爺，不僅孝順還樂善好施，生前大布施，往生捐大體，發揮生命的使用權！大馬實業家陳志遠，孝順又有愛心，尤其見到 上人，當天他就吃素，已經 11 年了！"
-        },
-        {
-          "type": "text",
-          "content": "五毛錢可以救人一甲子耶，上人想要送給大家一甲子的傳家寶耶"
-        },
-        {
-          "type": "text",
-          "content": "志工總動員 使命必達"
-        },
-        {
-          "type": "text",
-          "content": "又見菩薩齊合掌  千萬偈頌讚法王"
-        },
-        {
-          "type": "image",
           "src": "images/action_hints/hint_96.png"
         }
       ]
     },
     {
-      "title": "11/14：34.富中之富B",
+      "title": "11/12：35.富中之富B",
       "videos": [
         {
           "title": "[功德品] 富中之富 B",
-          "url": "https://www.youtube.com/watch?v=14EMlfGGBXY&list=PLGRfIGuFCUAQ",
+          "url": "https://www.youtube.com/watch?v=14EMlfGGBXY&list=PLbIvC-A2H2ko",
           "videoId": "14EMlfGGBXY"
         }
       ],
@@ -2994,46 +3099,70 @@ const ACTION_HINTS_DATA = {
       ]
     },
     {
-      "title": "11/12：36.黑區變亮區",
+      "title": "11/14：35.富中之富B",
       "videos": [
         {
-          "title": "[功德品] 第六功德‧黑區變亮區",
-          "url": "https://www.youtube.com/watch?v=1SAdHJZAVuc&list=PLbIvC-A2H2ko",
-          "videoId": "1SAdHJZAVuc"
+          "title": "[功德品] 富中之富 B",
+          "url": "https://www.youtube.com/watch?v=14EMlfGGBXY&list=PLGRfIGuFCUAQ",
+          "videoId": "14EMlfGGBXY"
         }
       ],
       "details": [
+        {
+          "type": "text",
+          "content": "【曲目：彌勒問】"
+        },
+        {
+          "type": "text",
+          "content": "os那~什麼是富中之富啊，開啟心靈的富有啊!"
+        },
+        {
+          "type": "text",
+          "content": "我見彼土諸菩薩 為求佛道行布施"
+        },
+        {
+          "type": "text",
+          "content": "這些實業家的菩薩身影，個個放下身段！災區發放，幫災民扛大米。還有新馬實業家，放下事業，回報佛恩。"
+        },
+        {
+          "type": "text",
+          "content": "金銀瑪瑙與寶飾車馬華蓋摩尼珠"
+        },
+        {
+          "type": "text",
+          "content": "你看!這些實業家夫人舉辦了一場又一場珠寶字畫義賣耶! 為善不欲人知，只求 上人 「ㄇㄞˋ煩惱」"
+        },
+        {
+          "type": "text",
+          "content": "又見菩薩利眾生願捨妻子與國土"
+        },
+        {
+          "type": "text",
+          "content": "溫居士參與 921 震災，他還捐一萬多坪土地蓋靜思堂欸！他說，留財產給子孫，不如留德給子孫，以善行做為傳家寶。"
+        },
+        {
+          "type": "text",
+          "content": "為救眾生諸病苦頭目髓腦亦樂施"
+        },
+        {
+          "type": "text",
+          "content": "這位航運界的鉅子李爺爺，不僅孝順還樂善好施，生前大布施，往生捐大體，發揮生命的使用權！大馬實業家陳志遠，孝順又有愛心，尤其見到 上人，當天他就吃素，已經 11 年了！"
+        },
+        {
+          "type": "text",
+          "content": "五毛錢可以救人一甲子耶，上人想要送給大家一甲子的傳家寶耶"
+        },
+        {
+          "type": "text",
+          "content": "志工總動員 使命必達"
+        },
+        {
+          "type": "text",
+          "content": "又見菩薩齊合掌  千萬偈頌讚法王"
+        },
         {
           "type": "image",
-          "src": "images/action_hints/hint_100.jpg"
-        }
-      ]
-    },
-    {
-      "title": "11/12：【第六功德】",
-      "videos": [
-        {
-          "title": "[功德品] 第六功德‧黑區變亮區",
-          "url": "https://www.youtube.com/watch?v=1SAdHJZAVuc&list=PLbIvC-A2H2ko",
-          "videoId": "1SAdHJZAVuc"
-        }
-      ],
-      "details": [
-        {
-          "type": "text",
-          "content": "第六功德不思議"
-        },
-        {
-          "type": "text",
-          "content": "生死煩惱盡遠離"
-        },
-        {
-          "type": "text",
-          "content": "能斷一切苦與厄"
-        },
-        {
-          "type": "text",
-          "content": "與佛如來無差異"
+          "src": "images/action_hints/hint_98.png"
         },
         {
           "type": "text",
@@ -3042,198 +3171,6 @@ const ACTION_HINTS_DATA = {
         {
           "type": "image",
           "src": "images/action_hints/hint_101.jpg"
-        }
-      ]
-    },
-    {
-      "title": "11/12：37.黑區變亮區",
-      "videos": [
-        {
-          "title": "[功德品] 第六功德‧黑區變亮區",
-          "url": "https://www.youtube.com/watch?v=1SAdHJZAVuc&list=PLbIvC-A2H2ko",
-          "videoId": "1SAdHJZAVuc"
-        }
-      ],
-      "details": [
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_102.jpg"
-        }
-      ]
-    },
-    {
-      "title": "11/12：【化城喻故事】",
-      "videos": [
-        {
-          "title": "[功德品] 諸惡道險猶長遠‧黑區變亮區(法海)",
-          "url": "https://www.youtube.com/watch?v=y2cdRGMovd0&list=PLbIvC-A2H2ko",
-          "videoId": "y2cdRGMovd0"
-        }
-      ],
-      "details": [
-        {
-          "type": "text",
-          "content": "諸惡道險猶長遠"
-        },
-        {
-          "type": "text",
-          "content": "愛無國界 吼"
-        },
-        {
-          "type": "text",
-          "content": "久受勤苦乃可度"
-        },
-        {
-          "type": "text",
-          "content": "難行能行 吼"
-        },
-        {
-          "type": "text",
-          "content": "當勤精進至寶所"
-        },
-        {
-          "type": "text",
-          "content": "令離生死入佛慧"
-        },
-        {
-          "type": "text",
-          "content": "小小螢火蟲 黑區變亮區"
-        },
-        {
-          "type": "text",
-          "content": "11/12："
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_103.jpg"
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_104.jpg"
-        }
-      ]
-    },
-    {
-      "title": "11/12：38.約旦",
-      "videos": [
-        {
-          "title": "[功德品] 張起大愛的風帆‧約旦(法海)",
-          "url": "https://www.youtube.com/watch?v=MD8To93EY0I&list=PLbIvC-A2H2ko",
-          "videoId": "MD8To93EY0I"
-        }
-      ],
-      "details": [
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_105.jpg"
-        }
-      ]
-    },
-    {
-      "title": "11/12：【曲目1：第三功德】",
-      "videos": [
-        {
-          "title": "[功德品] 第三功德‧約旦+土耳其",
-          "url": "https://www.youtube.com/watch?v=0UcRe5beSzw&list=PLbIvC-A2H2ko",
-          "videoId": "0UcRe5beSzw"
-        }
-      ],
-      "details": [
-        {
-          "type": "text",
-          "content": "第三功德難思議"
-        },
-        {
-          "type": "text",
-          "content": "自在度人顯願力"
-        },
-        {
-          "type": "text",
-          "content": "雖有煩擾無煩惱"
-        },
-        {
-          "type": "text",
-          "content": "雖有生死無畏懼"
-        },
-        {
-          "type": "text",
-          "content": "11/12："
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_106.jpg"
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_107.jpg"
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_108.jpg"
-        }
-      ]
-    },
-    {
-      "title": "11/12：39.約旦",
-      "videos": [
-        {
-          "title": "[功德品] 張起大愛的風帆‧約旦(法海)",
-          "url": "https://www.youtube.com/watch?v=MD8To93EY0I&list=PLbIvC-A2H2ko",
-          "videoId": "MD8To93EY0I"
-        }
-      ],
-      "details": [
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_109.jpg"
-        }
-      ]
-    },
-    {
-      "title": "11/12：【曲目2：啟航】",
-      "videos": [
-        {
-          "title": "[功德品] 張起大愛的風帆‧約旦(法海)",
-          "url": "https://www.youtube.com/watch?v=MD8To93EY0I&list=PLbIvC-A2H2ko",
-          "videoId": "MD8To93EY0I"
-        }
-      ],
-      "details": [
-        {
-          "type": "text",
-          "content": "張起大愛的風帆"
-        },
-        {
-          "type": "text",
-          "content": "耀眼金光燦爛"
-        },
-        {
-          "type": "text",
-          "content": "衝破巨浪向前航"
-        },
-        {
-          "type": "text",
-          "content": "救拔眾生到彼岸"
-        },
-        {
-          "type": "text",
-          "content": "救拔眾生"
-        },
-        {
-          "type": "text",
-          "content": "救拔眾生 到彼岸"
-        },
-        {
-          "type": "text",
-          "content": "11/12："
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_110.jpg"
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_111.jpg"
         }
       ]
     },
@@ -3249,7 +3186,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_112.jpg"
+          "src": "images/action_hints/hint_102.jpg"
         }
       ]
     },
@@ -3283,11 +3220,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_113.jpg"
+          "src": "images/action_hints/hint_103.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_114.jpg"
+          "src": "images/action_hints/hint_104.jpg"
         }
       ]
     },
@@ -3303,7 +3240,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_115.png"
+          "src": "images/action_hints/hint_105.png"
         }
       ]
     },
@@ -3339,11 +3276,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_116.jpg"
+          "src": "images/action_hints/hint_106.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_117.jpg"
+          "src": "images/action_hints/hint_107.jpg"
         }
       ]
     },
@@ -3359,7 +3296,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_118.jpg"
+          "src": "images/action_hints/hint_108.jpg"
         }
       ]
     },
@@ -3415,19 +3352,19 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_119.jpg"
+          "src": "images/action_hints/hint_109.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_120.jpg"
+          "src": "images/action_hints/hint_110.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_121.jpg"
+          "src": "images/action_hints/hint_111.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_122.jpg"
+          "src": "images/action_hints/hint_112.jpg"
         }
       ]
     },
@@ -3443,7 +3380,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_123.jpg"
+          "src": "images/action_hints/hint_113.jpg"
         }
       ]
     },
@@ -3467,7 +3404,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_124.jpg"
+          "src": "images/action_hints/hint_114.jpg"
         }
       ]
     },
@@ -3519,7 +3456,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_125.jpg"
+          "src": "images/action_hints/hint_115.jpg"
         }
       ]
     },
@@ -3535,7 +3472,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_126.jpg"
+          "src": "images/action_hints/hint_116.jpg"
         }
       ]
     },
@@ -3607,15 +3544,15 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_127.jpg"
+          "src": "images/action_hints/hint_117.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_128.jpg"
+          "src": "images/action_hints/hint_118.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_129.jpg"
+          "src": "images/action_hints/hint_119.jpg"
         }
       ]
     },
@@ -3631,7 +3568,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_130.jpg"
+          "src": "images/action_hints/hint_120.jpg"
         }
       ]
     },
@@ -3679,7 +3616,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_131.jpg"
+          "src": "images/action_hints/hint_121.jpg"
         }
       ]
     },
@@ -3697,11 +3634,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_132.jpg"
+          "src": "images/action_hints/hint_122.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_133.jpg"
+          "src": "images/action_hints/hint_123.jpg"
         }
       ]
     },
@@ -3717,7 +3654,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_134.jpg"
+          "src": "images/action_hints/hint_124.jpg"
         }
       ]
     },
@@ -3769,11 +3706,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_135.jpg"
+          "src": "images/action_hints/hint_125.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_136.jpg"
+          "src": "images/action_hints/hint_126.jpg"
         }
       ]
     },
@@ -3820,11 +3757,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_137.jpg"
+          "src": "images/action_hints/hint_127.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_138.jpg"
+          "src": "images/action_hints/hint_128.jpg"
         }
       ]
     },
@@ -3840,7 +3777,7 @@ const ACTION_HINTS_DATA = {
       "details": []
     },
     {
-      "title": "11/14：【曲目3：生生世世都在菩提中】",
+      "title": "11/14：36.辛巴威【曲目3：生生世世都在菩提中】",
       "videos": [
         {
           "title": "[功德品] 生生世世都在菩提中(辛巴威)",
@@ -3851,11 +3788,27 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "text",
-          "content": "立地藏王菩薩的願 但願眾生得離苦就算眼睛失明，腳步也不能停 (發觀世音菩薩的心)"
+          "content": "(大聲唱)立地藏王菩薩的願(藍衣出腳合十往上)"
         },
         {
           "type": "text",
-          "content": "但願愛心廣大無 我染疫了，恐怕過不了這一關(邊) 明天發放記得叫醒我(發心立願)師兄(生生世世都在菩提中)"
+          "content": "但願眾生得離苦(白衣出腳合十往上)"
+        },
+        {
+          "type": "text",
+          "content": "就算眼睛失(藍衣不低頭；雙手指尖相對矇住眼睛)明，腳步也不能停(藍衣收；白衣跑) (發觀世音菩薩的心) 但願~咳咳(白衣收)  咳咳 咳 咳~愛心廣大無"
+        },
+        {
+          "type": "text",
+          "content": "我染疫了(藍衣出右腳左手矇住鼻子)邊，恐怕(藍衣右手在腰間立掌)過不了這一關(藍衣右手往前上推) (發心)"
+        },
+        {
+          "type": "text",
+          "content": "明天發放(藍衣收；白衣出右腳給、手與肩同寬需壓掌)記得叫醒我(立願)  生生世世都在"
+        },
+        {
+          "type": "text",
+          "content": "師兄(藍衣出右腳右手向前下撫摸；部分需單腳跪；白衣雙手交疊分三波下壓；第一波兩腳打直手45度、第二波右腳弓步手45度；第三波右單腳高跪手壓平)(菩提中)"
         },
         {
           "type": "text",
@@ -3863,15 +3816,19 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "五生五世都要出生在這裡 (但願生生世世都在菩提中)"
+          "content": "但願生生世世都要出生在這裡 (世世都在菩提中)"
         },
         {
           "type": "text",
-          "content": "成為一位有力量的辛巴威人(立願)，翻轉世代的貧窮 (發心)"
+          "content": "成為(藍白衣收拿花合十)一位有力量的(立願)辛巴威人，翻轉世代的貧窮 (發心)"
         },
         {
           "type": "text",
-          "content": "但願生生世世都在菩提中 生生世世守護辛巴威"
+          "content": "(大聲唱)但願生生世世都在(白衣合十舉高)菩提中(藍衣合十平推最後舉高到額頭；白衣右肩對準陸地中心開左手花；第一波兩腳打直手貼耳、第二波左腳弓手貼耳、第三波左腳弓右腳高跪手開45度)"
+        },
+        {
+          "type": "text",
+          "content": "(大聲)生生世世 守護辛巴威(收、轉法師45、開綠燈放口袋)"
         },
         {
           "type": "text",
@@ -3879,11 +3836,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_139.jpg"
+          "src": "images/action_hints/hint_129.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_140.jpg"
+          "src": "images/action_hints/hint_130.jpg"
         }
       ]
     },
@@ -3899,7 +3856,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_141.jpg"
+          "src": "images/action_hints/hint_131.jpg"
         }
       ]
     },
@@ -3959,11 +3916,59 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_142.jpg"
+          "src": "images/action_hints/hint_132.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_143.jpg"
+          "src": "images/action_hints/hint_133.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_134.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_135.jpg"
+        }
+      ]
+    },
+    {
+      "title": "11/12：【曲目2：啟航】",
+      "videos": [
+        {
+          "title": "[功德品] 張起大愛的風帆‧約旦(法海)",
+          "url": "https://www.youtube.com/watch?v=MD8To93EY0I&list=PLbIvC-A2H2ko",
+          "videoId": "MD8To93EY0I"
+        }
+      ],
+      "details": [
+        {
+          "type": "text",
+          "content": "張起大愛的風帆"
+        },
+        {
+          "type": "text",
+          "content": "耀眼金光燦爛"
+        },
+        {
+          "type": "text",
+          "content": "衝破巨浪向前航"
+        },
+        {
+          "type": "text",
+          "content": "救拔眾生到彼岸"
+        },
+        {
+          "type": "text",
+          "content": "救拔眾生"
+        },
+        {
+          "type": "text",
+          "content": "救拔眾生 到彼岸"
+        },
+        {
+          "type": "text",
+          "content": "11/12："
         },
         {
           "type": "image",
@@ -3976,18 +3981,115 @@ const ACTION_HINTS_DATA = {
       ]
     },
     {
-      "title": "11/15：36.九二一-化城喻(若入是城)",
+      "title": "11/12：39.【第六功德】",
       "videos": [
         {
-          "title": "[化城喻故事] 921地湧菩薩",
-          "url": "https://www.youtube.com/watch?v=06ylKzGmhdQ",
-          "videoId": "06ylKzGmhdQ"
+          "title": "[功德品] 第六功德‧黑區變亮區",
+          "url": "https://www.youtube.com/watch?v=1SAdHJZAVuc&list=PLbIvC-A2H2ko",
+          "videoId": "1SAdHJZAVuc"
         }
       ],
-      "details": []
+      "details": [
+        {
+          "type": "text",
+          "content": "第六功德不思議"
+        },
+        {
+          "type": "text",
+          "content": "生死煩惱盡遠離"
+        },
+        {
+          "type": "text",
+          "content": "能斷一切苦與厄"
+        },
+        {
+          "type": "text",
+          "content": "與佛如來無差異"
+        },
+        {
+          "type": "text",
+          "content": "11/12："
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_146.jpg"
+        }
+      ]
     },
     {
-      "title": "11/15：【曲目2：化城喻故事】法師45度",
+      "title": "11/12：40.黑區變亮區",
+      "videos": [
+        {
+          "title": "[功德品] 第六功德‧黑區變亮區",
+          "url": "https://www.youtube.com/watch?v=1SAdHJZAVuc&list=PLbIvC-A2H2ko",
+          "videoId": "1SAdHJZAVuc"
+        }
+      ],
+      "details": [
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_147.jpg"
+        }
+      ]
+    },
+    {
+      "title": "11/12：【化城喻故事】",
+      "videos": [
+        {
+          "title": "[功德品] 諸惡道險猶長遠‧黑區變亮區(法海)",
+          "url": "https://www.youtube.com/watch?v=y2cdRGMovd0&list=PLbIvC-A2H2ko",
+          "videoId": "y2cdRGMovd0"
+        }
+      ],
+      "details": [
+        {
+          "type": "text",
+          "content": "普天三無音樂開綠燈"
+        },
+        {
+          "type": "text",
+          "content": "諸惡道險猶長遠"
+        },
+        {
+          "type": "text",
+          "content": "愛無國界 吼"
+        },
+        {
+          "type": "text",
+          "content": "久受勤苦乃可度"
+        },
+        {
+          "type": "text",
+          "content": "難行能行 吼"
+        },
+        {
+          "type": "text",
+          "content": "當勤精進至寶所"
+        },
+        {
+          "type": "text",
+          "content": "令離生死入佛慧"
+        },
+        {
+          "type": "text",
+          "content": "小小螢火蟲 黑區變亮區"
+        },
+        {
+          "type": "text",
+          "content": "11/12："
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_148.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_149.jpg"
+        }
+      ]
+    },
+    {
+      "title": "11/15：36.九二一-【曲目2：化城喻故事】法師45度",
       "videos": [
         {
           "title": "[化城喻故事] 921地湧菩薩",
@@ -4034,11 +4136,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_153.jpg"
+          "src": "images/action_hints/hint_150.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_154.jpg"
+          "src": "images/action_hints/hint_151.jpg"
         }
       ]
     },
@@ -4054,7 +4156,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_155.jpg"
+          "src": "images/action_hints/hint_152.jpg"
         }
       ]
     },
@@ -4098,11 +4200,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_156.jpg"
+          "src": "images/action_hints/hint_153.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_157.jpg"
+          "src": "images/action_hints/hint_154.jpg"
         }
       ]
     },
@@ -4118,7 +4220,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "image",
-          "src": "images/action_hints/hint_158.jpg"
+          "src": "images/action_hints/hint_155.jpg"
         }
       ]
     },
@@ -4152,16 +4254,16 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_159.jpg"
+          "src": "images/action_hints/hint_156.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_160.jpg"
+          "src": "images/action_hints/hint_157.jpg"
         }
       ]
     },
     {
-      "title": "11/15：39.報佛恩",
+      "title": "11/15：39.報佛恩【曲目1：人間導師】",
       "videos": [
         {
           "title": "[功德品] 報佛恩",
@@ -4169,11 +4271,6 @@ const ACTION_HINTS_DATA = {
           "videoId": "KwsN8MKQxOE"
         }
       ],
-      "details": []
-    },
-    {
-      "title": "11/15：【曲目1：人間導師】",
-      "videos": [],
       "details": [
         {
           "type": "text",
@@ -4213,11 +4310,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_161.jpg"
+          "src": "images/action_hints/hint_158.jpg"
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_162.jpg"
+          "src": "images/action_hints/hint_159.jpg"
         }
       ]
     },
@@ -4345,19 +4442,19 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
+          "src": "images/action_hints/hint_160.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_161.jpg"
+        },
+        {
+          "type": "image",
+          "src": "images/action_hints/hint_162.jpg"
+        },
+        {
+          "type": "image",
           "src": "images/action_hints/hint_163.jpg"
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_164.jpg"
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_165.jpg"
-        },
-        {
-          "type": "image",
-          "src": "images/action_hints/hint_166.jpg"
         }
       ]
     },
@@ -4365,6 +4462,10 @@ const ACTION_HINTS_DATA = {
       "title": "【慈濟小行星曲目：慈濟小行星】",
       "videos": [],
       "details": [
+        {
+          "type": "text",
+          "content": "上人：人人這腦中有一塊叫做慈悲利他的區域。在我們心腦裏面，我們要救人的力量，原來是那一點一滴的累積，只要我們方向對，點滴都可以幫助人!"
+        },
         {
           "type": "text",
           "content": "浩瀚的天空有顆慈濟小行星在無垠的宇宙繞著太陽系運行"
@@ -4379,7 +4480,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "image",
-          "src": "images/action_hints/hint_167.jpg"
+          "src": "images/action_hints/hint_164.jpg"
         }
       ]
     },
@@ -4389,7 +4490,7 @@ const ACTION_HINTS_DATA = {
       "details": [
         {
           "type": "text",
-          "content": "前奏轉乙舞台，腳頂線"
+          "content": "前奏轉乙舞台腳頂線，改開黃燈"
         },
         {
           "type": "text",
@@ -4397,11 +4498,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "我的心 在靜思中感恩"
-        },
-        {
-          "type": "text",
-          "content": "我的心念(舉高)充滿虔誠"
+          "content": "我的心在靜思中感恩我的心念(舉高)充滿虔誠"
         },
         {
           "type": "text",
@@ -4413,7 +4510,7 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "用心(舉高) 祈禱  但願人人(慢慢收)牽手心連心"
+          "content": "用心(舉高) 祈禱  但願人人(慢慢收)牽手心連心"
         },
         {
           "type": "text",
@@ -4421,19 +4518,11 @@ const ACTION_HINTS_DATA = {
         },
         {
           "type": "text",
-          "content": "我的心 在靜思中感恩"
+          "content": "我的心在靜思中感恩我的心念(舉高)上達諸佛心"
         },
         {
           "type": "text",
-          "content": "我的心念(舉高)上達諸佛心"
-        },
-        {
-          "type": "text",
-          "content": "大家心口一念(慢慢收)"
-        },
-        {
-          "type": "text",
-          "content": "化解惡念結善緣 祈求天下無災 歲歲年年"
+          "content": "大家心口一念(慢慢收)化解惡念結善緣 祈求天下無災 歲歲年年"
         }
       ]
     }

@@ -4003,6 +4003,56 @@ svg {
   color: #0f172a;
 }
 
+.batch-quick-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #f1f5f9;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  flex-wrap: wrap;
+}
+
+.batch-quick-select-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.batch-quick-select-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  white-space: nowrap;
+}
+
+.batch-category-select {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 13px;
+  font-weight: 600;
+  outline: none;
+}
+
+.batch-category-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.batch-load-btn {
+  padding: 6px 14px !important;
+  font-size: 12.5px !important;
+  white-space: nowrap;
+}
+
 .batch-input-wrapper textarea:focus {
   outline: none;
   border-color: #7c3aed;
@@ -4058,18 +4108,18 @@ svg {
   color: #64748b;
 }
 
-/* A4 Screen Preview Sheet (Portrait 3 Columns x 4 Rows - 12-Card Adaptive Fit with Safe Margins) */
+/* A4 Screen Preview Sheet (Portrait 4 Columns x 4 Rows - 16-Card Adaptive Fit with Safe Margins) */
 .a4-page-preview {
   background: #ffffff;
   width: 100%;
-  max-width: 520px; /* A4 portrait ratio on screen */
+  max-width: 540px; /* A4 portrait ratio on screen */
   aspect-ratio: 210 / 297;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
   border-radius: 4px;
   box-sizing: border-box;
   padding: 8px 8px; /* 保留適當的上下邊距以對應實際列印效果 (上下左右各 5mm 等比) */
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(4, 1fr);
   gap: 2.5px;
 }
@@ -4141,9 +4191,9 @@ svg {
     page-break-after: always;
     break-after: page;
     box-sizing: border-box;
-    padding: 5mm 5mm; /* 上下左右各保留 5mm 安全邊界避免印表機裁切 */
+    padding: 5mm 4mm; /* 上下各 5mm、左右各 4mm 安全邊界避免印表機裁切 */
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     grid-template-rows: repeat(4, 1fr);
     gap: 1.5mm;
     background: #ffffff;
